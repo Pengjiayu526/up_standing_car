@@ -1,0 +1,14 @@
+"./delay.o"
+"./empty.o"
+"./ti_msp_dl_config.o"
+"./startup_mspm0g350x_ticlang.o"
+"./inv_mpu.o"
+"./inv_mpu_dmp_motion_driver.o"
+"./mpu6050.o"
+"./mpuiic.o"
+"./Hardware/CONTROL/control.o"
+"./Hardware/ENCODER/encoder.o"
+"./Hardware/MOTOR/motor.o"
+-l"./device_linker.cmd"
+-ldevice.cmd.genlibs
+-llibc.a
